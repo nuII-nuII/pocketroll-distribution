@@ -12,10 +12,10 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
-          "version": "0.9.6",
-          "date": "2026-12-15T20:19:20Z",
-          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.6-33.ipa",
-          "size": 1979715,
+          "version": "0.9.7",
+          "date": "2026-12-15T20:55:55Z",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.7-34.ipa",
+          "size": 1990626,
           "minOSVersion": "18.0"
         }
       ]
