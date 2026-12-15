@@ -8,7 +8,7 @@
       "bundleIdentifier": "app.pocketroll.reader",
       "developerName": "nuII-nuII",
       "localizedDescription": "PocketRoll iOS preview builds.",
-      "iconURL": "https://github.com/nuII-nuII.png",
+      "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
           "version": "0.8.7",
@@ -19,5 +19,6 @@
         }
       ]
     }
-  ]
+  ],
+  "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png"
 }
