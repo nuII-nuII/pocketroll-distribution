@@ -2,6 +2,7 @@
   "name": "PocketRoll",
   "identifier": "app.pocketroll.reader.distribution",
   "sourceURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
   "apps": [
     {
       "name": "PocketRoll",
@@ -11,14 +12,13 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
-          "version": "0.8.7",
-          "date": "2026-12-15T09:39:26Z",
-          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.8.7-24.ipa",
-          "size": 1666643,
+          "version": "0.8.8",
+          "date": "2026-12-15T10:00:59Z",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.8.8-25.ipa",
+          "size": 1682897,
           "minOSVersion": "18.0"
         }
       ]
     }
-  ],
-  "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png"
+  ]
 }
