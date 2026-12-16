@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.0",
+          "date": "2026-12-16T13:37:12Z",
+          "localizedDescription": "iPhoneとGoogleフォトの照合中表示を統一し、起動後の試行件数と成功件数を表示します。iPhoneの元写真・動画の削除候補を、開始日と終了日で絞り込めます。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.0-45.ipa",
+          "size": 2560766,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.17",
           "date": "2026-12-16T12:08:45Z",
           "localizedDescription": "Googleフォトの原本共有と自動走査で、候補検索から一致判定、Web IDの保存まで同じ処理を使うようにしました。",
