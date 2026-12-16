@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "0.9.13",
+          "date": "2026-12-16T10:27:53Z",
+          "localizedDescription": "Pickerのリンクから原本ページを直接開けるようにしました。Googleフォト取り込みの接続ボタンを省き、選択画面を直接開きます。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.13-40.ipa",
+          "size": 2549821,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.12",
           "date": "2026-12-16T10:07:32Z",
           "localizedDescription": "GoogleフォトのPickerリンクの遷移先を確認する処理と、Webアカウントの案内を改善。写真もGoogleフォトの原本からiPhone原本を再照合できます。",
