@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "0.9.11",
+          "date": "2026-12-16T09:43:40Z",
+          "localizedDescription": "GoogleフォトのPicker取り込みで、同じ項目をWeb IDで照合。写真・動画の原本共有と、写真アプリとの原本照合を改善しました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.11-38.ipa",
+          "size": 2546796,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.10",
           "date": "2026-12-16T06:10:11Z",
           "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.10-37.ipa",
