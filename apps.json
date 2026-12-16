@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "0.9.16",
+          "date": "2026-12-16T11:53:40Z",
+          "localizedDescription": "GoogleフォトのWeb IDを保存してから原本を共有します。PocketRoll独自のGoogleアカウント照合を廃止し、共有・自動走査・取り込みでWeb IDを共通して使います。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.16-43.ipa",
+          "size": 2533243,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.15",
           "date": "2026-12-16T11:17:47Z",
           "localizedDescription": "iPhoneから取り込んだ項目の原本をGoogleフォトで共有するとき、照合で確定したWeb IDを保存します。原本の照合画面で、自動照合を試みた項目の数え方を修正しました。",
