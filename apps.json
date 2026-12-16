@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.6",
+          "date": "2026-12-16T21:09:13Z",
+          "localizedDescription": "Googleフォトで縮小・再圧縮された写真の原本照合を改善し、必要に応じて前後の写真も確認します。候補を区別できない場合は紐づけません。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.6-51.ipa",
+          "size": 2735456,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.5",
           "date": "2026-12-16T19:55:42Z",
           "localizedDescription": "Googleフォトで縮小・再圧縮された写真の原本照合を改善しました。候補を区別できない場合は紐づけません。",
