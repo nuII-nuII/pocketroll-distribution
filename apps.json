@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.5",
+          "date": "2026-12-16T19:55:42Z",
+          "localizedDescription": "Googleフォトで縮小・再圧縮された写真の原本照合を改善しました。候補を区別できない場合は紐づけません。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.5-50.ipa",
+          "size": 2707203,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.4",
           "date": "2026-12-16T19:03:49Z",
           "localizedDescription": "Googleフォトの原本共有が失敗した項目で、日付と時刻を指定した一覧取得や原本照合を診断し、全ログをコピーできます。診断は写真・紐づけを変更しません。",
