@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.3",
+          "date": "2026-12-16T18:06:50Z",
+          "localizedDescription": "Googleフォトの原本照合で撮影時刻がわずかにずれた候補も確認し、共有と自動照合で同じ紐づけを使います。原本の直接ダウンロードを優先します。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.3-48.ipa",
+          "size": 2664673,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.2",
           "date": "2026-12-16T17:17:05Z",
           "localizedDescription": "Googleフォトの原本候補を撮影日順の一覧から探します。同じ日の一覧を再利用し、写真・動画の候補について撮影日時・ファイル名・寸法を照合します。Googleフォトがアクセスを制限した場合は自動照合を一時停止します。",
