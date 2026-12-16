@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "0.9.14",
+          "date": "2026-12-16T10:57:50Z",
+          "localizedDescription": "原本の照合を設定の1か所にまとめ、iPhoneとGoogleフォトの紐づけ状況を表示します。照合を続けて行い、原本が確定した重複コピーはその場で統合を試みます。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.14-41.ipa",
+          "size": 2558407,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.13",
           "date": "2026-12-16T10:27:53Z",
           "localizedDescription": "Pickerのリンクから原本ページを直接開けるようにしました。Googleフォト取り込みの接続ボタンを省き、選択画面を直接開きます。",
