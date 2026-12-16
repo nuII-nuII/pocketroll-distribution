@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "0.9.12",
+          "date": "2026-12-16T10:07:32Z",
+          "localizedDescription": "GoogleフォトのPickerリンクの遷移先を確認する処理と、Webアカウントの案内を改善。写真もGoogleフォトの原本からiPhone原本を再照合できます。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-0.9.12-39.ipa",
+          "size": 2550114,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.11",
           "date": "2026-12-16T09:43:40Z",
           "localizedDescription": "GoogleフォトのPicker取り込みで、同じ項目をWeb IDで照合。写真・動画の原本共有と、写真アプリとの原本照合を改善しました。",
