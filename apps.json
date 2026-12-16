@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.1",
+          "date": "2026-12-16T16:35:30Z",
+          "localizedDescription": "iPhoneから取り込むとき、スライド選択中に画面端で自動スクロールし、期間指定でも取り込めます。写真ライブラリのアクセス状態を表示し、原本共有を再試行できるようにしました。Googleフォトの原本検索で、撮影日時の読み取りとエラー表示を改善しました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.1-46.ipa",
+          "size": 2583817,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-16T13:37:12Z",
           "localizedDescription": "iPhoneとGoogleフォトの照合中表示を統一し、起動後の試行件数と成功件数を表示します。iPhoneの元写真・動画の削除候補を、開始日と終了日で絞り込めます。",
