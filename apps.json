@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.10",
+          "date": "2026-12-19T16:31:30Z",
+          "localizedDescription": "Googleフォトの原本がまだ確定していない写真だけをギャラリーに表示できます。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.10-55.ipa",
+          "size": 2756896,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.9",
           "date": "2026-12-19T15:26:50Z",
           "localizedDescription": "Googleフォトの一覧で撮影時刻が前後していても、原本の検索がその場で止まらないようにしました。",
