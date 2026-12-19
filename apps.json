@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.11",
+          "date": "2026-12-19T17:40:53Z",
+          "localizedDescription": "原本照合で検索範囲を広げる際の一覧復帰と、比較材料やセッションを確認できない場合のログを改善しました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.11-56.ipa",
+          "size": 2769013,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.10",
           "date": "2026-12-19T16:31:30Z",
           "localizedDescription": "Googleフォトの原本がまだ確定していない写真だけをギャラリーに表示できます。",
