@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.12",
+          "date": "2026-12-19T19:39:30.123Z",
+          "localizedDescription": "原本照合で不透明なPNGと縦長・横長の画像に対応し、照合できない理由を詳しく表示します。Googleフォトの一覧検索と原本取得の表示先を分け、検索範囲を広げる際の動作を改善しました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.12-57.ipa",
+          "size": 2775986,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-12-19T17:40:53Z",
           "localizedDescription": "原本照合で検索範囲を広げる際の一覧復帰と、比較材料やセッションを確認できない場合のログを改善しました。",
