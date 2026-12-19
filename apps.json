@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.8",
+          "date": "2026-12-19T05:42:17Z",
+          "localizedDescription": "Googleフォト原本の検索と一致判定を一本化しました。一致候補が複数あるときは、iPhoneの前後の写真もその場で照合して絞り込みます。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.8-53.ipa",
+          "size": 2744700,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.7",
           "date": "2026-12-17T19:00:29Z",
           "localizedDescription": "Googleフォト原本の照合と紐づけを、共有・自動照合・設定の原本比較で共通化しました。共有に失敗したときは、その試行のログをコピーできます。",
