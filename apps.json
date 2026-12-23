@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.13",
+          "date": "2026-12-23T09:53:00.332Z",
+          "localizedDescription": "縮小画素照合で画像サイズだけを理由に除外していた下限をなくしました。GoogleフォトとiPhoneの原本照合で同じ比較処理を使い、ギャラリーと原本照合の進捗に「iPhone未照合」フィルターを追加しました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.13-58.ipa",
+          "size": 2803727,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.12",
           "date": "2026-12-19T19:39:30.123Z",
           "localizedDescription": "原本照合で不透明なPNGと縦長・横長の画像に対応し、照合できない理由を詳しく表示します。Googleフォトの一覧検索と原本取得の表示先を分け、検索範囲を広げる際の動作を改善しました。",
