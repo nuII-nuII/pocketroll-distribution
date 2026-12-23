@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.15",
+          "date": "2026-12-23T13:06:31.061Z",
+          "localizedDescription": "JPEG圧縮で色の境界がぼやけた同一写真を照合しやすくしました。診断画面から実際に比較した2枚をZIPで共有できます。原本共有中に同じGoogleフォトIDの項目が統合されても、共有を続けられるようにしました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.15-60.ipa",
+          "size": 2880873,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.14",
           "date": "2026-12-23T11:46:56.219Z",
           "localizedDescription": "編集後の写真をそのまま共有できるようにしました。同じ写真のPNG/JPEG間の圧縮差を見分けやすくし、照合の進捗と実際に比較したファイルが分かるログを改善しました。",
