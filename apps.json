@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.14",
+          "date": "2026-12-23T11:46:56.219Z",
+          "localizedDescription": "編集後の写真をそのまま共有できるようにしました。同じ写真のPNG/JPEG間の圧縮差を見分けやすくし、照合の進捗と実際に比較したファイルが分かるログを改善しました。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.14-59.ipa",
+          "size": 2816240,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.13",
           "date": "2026-12-23T09:53:00.332Z",
           "localizedDescription": "縮小画素照合で画像サイズだけを理由に除外していた下限をなくしました。GoogleフォトとiPhoneの原本照合で同じ比較処理を使い、ギャラリーと原本照合の進捗に「iPhone未照合」フィルターを追加しました。",
