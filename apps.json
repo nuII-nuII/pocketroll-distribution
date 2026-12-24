@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.0.19",
+          "date": "2026-12-24T09:26:16.695Z",
+          "localizedDescription": "一覧の選択UIと原本共有時のクラッシュを修正し、双方に複数の原本候補がある場合も同一写真として確認できる組を安全にまとめる処理を改善しました。Mac回帰試験・実機向けビルド確認済み。SimulatorのUI試験は未実施の実機検証版です。",
+          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.19-64.ipa",
+          "size": 3299674,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.18",
           "date": "2026-12-24T04:21:16.327Z",
           "localizedDescription": "実機確認用の検証版（SimulatorのUI試験は未完了）。原本IDの競合を再照合し、真正重複の統合・再試行時の処理と一覧の範囲選択中の自動スクロールを改善しました。",
