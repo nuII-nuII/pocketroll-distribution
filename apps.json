@@ -15,7 +15,7 @@
           "version": "1.0.21",
           "date": "2026-12-25T06:35:29.498Z",
           "localizedDescription": "Google取り込み中の実ファイルを共通比較器で照合し、既存カードがなくてもiPhone原本を探索できるようにしました。個別に一意な原本の共有とカード統合の保留を分離し、片側複数IDは各原本の独立した一意照合で確認します。両側複数IDでは従来の全対一致・前後確認を維持します。前後の無関係な保留の扱い、PNG/JPEG比較、ID競合の比較ペアとZIP診断も改善しました。Mac回帰試験と実機向けビルド確認済み。SimulatorのUI試験は未実施の実機検証版です。",
-          "downloadURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/PocketRoll-1.0.21-66.ipa",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@a905521a174c4e478802f82f70382d1f998a9a58/PocketRoll-1.0.21-66.ipa",
           "size": 3481942,
           "minOSVersion": "18.0"
         },
