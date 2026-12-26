@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.1",
+          "date": "2026-12-26T12:34:19.230Z",
+          "localizedDescription": "iOS 26以降で、原本の照合画面から開始した照合を画面ロック中も継続する試験機能を追加。既存の共通照合を使用し、通信・システムの中断時には完了済みの紐づけを維持して未完了分を引き継ぎます。Mac回帰テストと実機向けビルドは成功。ロック中のGoogleフォト通信とPhotoKit取得は実機での確認が必要です。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@dfacb6db6ea4915555b8ccd6f76b834cbcb7f0c5/PocketRoll-1.1.1-69.ipa",
+          "size": 3531783,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.0",
           "date": "2026-12-26T02:46:02.264Z",
           "localizedDescription": "原本照合の安定化を受け、写真アプリからの原本削除をiPhoneとGoogleフォトの双方で原本IDが確定している項目に限定。競合保留・片側未照合は対象外とし、削除直前にも両IDと軽量コピーを再確認します。従来のバックアップ確認、iOSの削除確認を維持。Mac回帰試験・実機向けビルド確認済み。",
