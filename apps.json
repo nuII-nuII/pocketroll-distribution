@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-26T02:46:02.264Z",
+          "localizedDescription": "原本照合の安定化を受け、写真アプリからの原本削除をiPhoneとGoogleフォトの双方で原本IDが確定している項目に限定。競合保留・片側未照合は対象外とし、削除直前にも両IDと軽量コピーを再確認します。従来のバックアップ確認、iOSの削除確認を維持。Mac回帰試験・実機向けビルド確認済み。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@7e45eb456ce532ffe26179f5f0c6efdbd842c28e/PocketRoll-1.1.0-68.ipa",
+          "size": 3505290,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.22",
           "date": "2026-12-25T11:17:57.026Z",
           "localizedDescription": "取得済みGoogle原本を同一セッション内で再利用し、片側が1原本に独立して確定する複数候補は前後の追加取得より先に照合します。両側複数の全対・並び確認は維持。ID競合保留中に旧iPhone IDが画素比較を妨げる問題を修正し、手動共有でも再統合を試します。Mac回帰試験・実機向けビルド確認済み。実機での操作確認は未実施です。",
