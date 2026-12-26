@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.2",
+          "date": "2026-12-26T16:47:19.237Z",
+          "localizedDescription": "設定→原本の照合に照合待機画面を追加。iPhone原本・Google原本を現在照合中のサムネイルと取得・比較の進捗で表示します。表示中は自動ロックを抑止でき、画面を閉じると元の設定に戻ります。iOS 18以降対応。照合・紐づけ・削除条件は変更していません。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@ee81119b50cd676c50d30762c598e95bf3c7c99c/PocketRoll-1.1.2-70.ipa",
+          "size": 3569534,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.1",
           "date": "2026-12-26T12:34:19.230Z",
           "localizedDescription": "iOS 26以降で、原本の照合画面から開始した照合を画面ロック中も継続する試験機能を追加。既存の共通照合を使用し、通信・システムの中断時には完了済みの紐づけを維持して未完了分を引き継ぎます。Mac回帰テストと実機向けビルドは成功。ロック中のGoogleフォト通信とPhotoKit取得は実機での確認が必要です。",
