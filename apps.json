@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.4",
+          "date": "2026-12-28T05:38:31.595Z",
+          "localizedDescription": "Googleフォトの撮影日順一覧を取得済みページ単位で5分間キャッシュし、確認済みの近い時刻範囲の一覧通信を省略。通常の狭い写真検索は新しい方向へ5分先まで一覧のみ先取りし、密集時は従来の範囲に戻します。認証セッション変更・競合再照合ではキャッシュを破棄。原本ダウンロード、画素照合、紐づけ・削除条件は変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@c497bbd85751d993bd12875743377e8a2a85a2fc/PocketRoll-1.1.4-72.ipa",
+          "size": 3570251,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.3",
           "date": "2026-12-26T17:38:09.704Z",
           "localizedDescription": "Googleフォト原本検索の失敗時、最も近い撮影時刻が一意でなくても、実際に比較した原本ペアを選択して診断ZIPを共有できるよう修正。基準未達のペア優先、16 MiB上限、同一取得済みファイルを再利用。照合判定・紐づけ・削除条件は変更なし。",
