@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.5",
+          "date": "2026-12-29T13:09:33.486Z",
+          "localizedDescription": "Live PhotosのGoogleフォト原本ZIP（静止画・動画）に対応。静止画は共通の原本比較に渡し、共有時は静止画と動画の両方を無変換で渡します。iPhoneのLive Photos原本共有も対応する動画を取得。不正なZIPの拒否、容量・取得期限、既存の削除保護を維持。Live Photosの表示再生や自動削除の仕様は変更していません。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@e3813efa4117e29999045ec6e8c2fc18d4e83927/PocketRoll-1.1.5-73.ipa",
+          "size": 3590104,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.4",
           "date": "2026-12-28T05:38:31.595Z",
           "localizedDescription": "Googleフォトの撮影日順一覧を取得済みページ単位で5分間キャッシュし、確認済みの近い時刻範囲の一覧通信を省略。通常の狭い写真検索は新しい方向へ5分先まで一覧のみ先取りし、密集時は従来の範囲に戻します。認証セッション変更・競合再照合ではキャッシュを破棄。原本ダウンロード、画素照合、紐づけ・削除条件は変更なし。",
