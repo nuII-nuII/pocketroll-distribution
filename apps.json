@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.7",
+          "date": "2026-12-30T14:41:11.170Z",
+          "localizedDescription": "高解像度写真の境界的な照合で、両原本を原寸デコードしてから共通の縮小処理で再比較。判定基準・原本削除の保護は変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@600423d7e6ff1f3ad721665c08552901baac8e42/PocketRoll-1.1.7-75.ipa",
+          "size": 3594544,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.6",
           "date": "2026-12-30T13:47:38.121Z",
           "localizedDescription": "SideStoreのモバイル通信アップデート検証用。1.1.5から機能変更なし。",
