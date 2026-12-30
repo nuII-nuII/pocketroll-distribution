@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.6",
+          "date": "2026-12-30T13:47:38.121Z",
+          "localizedDescription": "SideStoreのモバイル通信アップデート検証用。1.1.5から機能変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@fda9c3fca5ce913b7a209d102e1a182071c5c395/PocketRoll-1.1.6-74.ipa",
+          "size": 3589924,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.5",
           "date": "2026-12-29T13:09:33.486Z",
           "localizedDescription": "Live PhotosのGoogleフォト原本ZIP（静止画・動画）に対応。静止画は共通の原本比較に渡し、共有時は静止画と動画の両方を無変換で渡します。iPhoneのLive Photos原本共有も対応する動画を取得。不正なZIPの拒否、容量・取得期限、既存の削除保護を維持。Live Photosの表示再生や自動削除の仕様は変更していません。",
