@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.18",
+          "date": "2026-12-31T09:20:27.140Z",
+          "localizedDescription": "Live Photoの別キー画像候補を動画照合とリンク付きで診断。小JPEGの端末間デコード差、同色サンプリング再圧縮への対応を改善。大画像は面積平均・高解像度区画比較・省メモリJPEG処理で96MPまで対応。一致判定の閾値・Live Photo削除条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@a004c629be7631d64bd4a8f05c88710114f90249/PocketRoll-1.1.18-86.ipa",
+          "size": 3959247,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.17",
           "date": "2026-12-31T08:18:41.807Z",
           "localizedDescription": "動画原本の比較を開始できない場合、非対応のコーデック、トラック数、表示変換、画素形式、音声形式などの具体的な理由を診断ログに出力。一致判定・削除条件は変更なし。",
