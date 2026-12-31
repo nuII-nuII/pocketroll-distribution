@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.13",
+          "date": "2026-12-31T06:37:39.008Z",
+          "localizedDescription": "iPhone・Googleフォトの原本未照合の絞り込みに動画を含める。ID競合保留の絞り込みも写真と動画に対応。原本照合・削除の判定条件は変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@57040d382f0cc056bc22e59008970187dc1cc4c9/PocketRoll-1.1.13-81.ipa",
+          "size": 3728794,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.12",
           "date": "2026-12-31T06:24:07.388Z",
           "localizedDescription": "原寸再比較の入口を共通化し、縮小デコードで局所差が生じた場合でも原寸から既存基準で一致すれば確定。再圧縮検証は原寸比較の結果を引き継ぎ、必要な場合だけ実行。最終一致基準は変更なし。",
