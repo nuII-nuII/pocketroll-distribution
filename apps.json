@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.14",
+          "date": "2026-12-31T07:02:50.458Z",
+          "localizedDescription": "縦横比が逆の画像を90度・270度回転して共通の画素比較で検証。回転しても縦横比の合わないGIFなどは、確認済み寸法から不一致と判定。再圧縮・量子化表・原寸残差の詳細ログを追加。メールの保存済み宛先からmailto:を除去。最終一致基準は変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@4ac0ff0364c2e56125b8f478890fd2e7116aeef2/PocketRoll-1.1.14-82.ipa",
+          "size": 3738168,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.13",
           "date": "2026-12-31T06:37:39.008Z",
           "localizedDescription": "iPhone・Googleフォトの原本未照合の絞り込みに動画を含める。ID競合保留の絞り込みも写真と動画に対応。原本照合・削除の判定条件は変更なし。",
