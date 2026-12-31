@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.12",
+          "date": "2026-12-31T06:24:07.388Z",
+          "localizedDescription": "原寸再比較の入口を共通化し、縮小デコードで局所差が生じた場合でも原寸から既存基準で一致すれば確定。再圧縮検証は原寸比較の結果を引き継ぎ、必要な場合だけ実行。最終一致基準は変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@b6daa11f5b3a325f6488e0fa43d6952b91681085/PocketRoll-1.1.12-80.ipa",
+          "size": 3728521,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.11",
           "date": "2026-12-31T05:35:31.456Z",
           "localizedDescription": "カード内の全原本一致を先に紐づけ、同じ原本IDを持つ別カードの統合は後続照合で検証。通常の原本探索を前後5分以内に統一し、24時間探索を廃止。今回の原本共有ログをメールで送信する機能を追加。",
