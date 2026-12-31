@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.16",
+          "date": "2026-12-31T08:05:12.413Z",
+          "localizedDescription": "JPEG再圧縮検証に共通の固定デコーダを同梱し、端末間の色補間差を抑制。原寸再比較を優先し、低メモリ処理で4MPまで対応（1080p・1440p）。大画素JPEG/HEICパノラマは実際の限定縮小寸法を検証して画素比較。既存の一致基準・削除安全条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@efe89ddfbc874d4cecaffd8b774ce25c7d0d76dd/PocketRoll-1.1.16-84.ipa",
+          "size": 3915280,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.15",
           "date": "2026-12-31T07:44:07.224Z",
           "localizedDescription": "動画は写真と共通の候補探索から、実ファイル・全フレーム・音声を照合。再圧縮・寸法差・回転に対応し、未確認・複数一致は保留。PNGの原寸透過を行単位で確認、JPEGの4:2:0→4:4:4再圧縮検証、無地の末端1pxのみの奇数→偶数補正を追加。照合基準・削除の安全条件は維持。",
