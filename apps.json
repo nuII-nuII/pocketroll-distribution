@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.8",
+          "date": "2026-12-31T02:06:17.104Z",
+          "localizedDescription": "自動原本照合で近い撮影日時の探索を先に進め、±24時間等の広域探索を後回しにします。16ビットPNGは原寸で透過を確認し共通比較へ。既存の照合基準と原本削除の保護は変更なし。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@b5ada13b209fba3aa54d61a887c111367e11481f/PocketRoll-1.1.8-76.ipa",
+          "size": 3605857,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.7",
           "date": "2026-12-30T14:41:11.170Z",
           "localizedDescription": "高解像度写真の境界的な照合で、両原本を原寸デコードしてから共通の縮小処理で再比較。判定基準・原本削除の保護は変更なし。",
