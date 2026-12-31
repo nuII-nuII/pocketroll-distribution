@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.21",
+          "date": "2026-12-31T18:45:04.814Z",
+          "localizedDescription": "連写を1枚の軽量代表画像と全コマの原本グループとして管理。代表コマの違いは候補提示のみ。動画原本照合を再構成し、VP9の4プロファイル、8/10/12bit、対応HDR・色形式、音声再圧縮・モノラル/ステレオ差・AACの余白を検証。安全に一致を確認できない場合は保留。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@132137d57bc2c4492114be8f01630913f07847db/PocketRoll-1.1.21-89.ipa",
+          "size": 4439766,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.20",
           "date": "2026-12-31T10:20:18.163Z",
           "localizedDescription": "Googleフォト原本のVP9動画（8bit・4:2:0・SDRの対応条件内）をiOS 18からソフトウェア復号して照合。既存の全フレーム・音声比較を共通使用し、一致基準・削除条件を維持。",
