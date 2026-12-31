@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.22",
+          "date": "2026-12-31T19:22:43.143Z",
+          "localizedDescription": "連写候補の遅延読み込みと種別判定を修正。動画は編集後の現行版を取得し、回転処理を共通化。微差のある原本候補を目視確認して手動紐付けできるようにし、自動一致・削除とは分離。VP9高速復号とメモリ削減、完全一致する圧縮データの復号省略・取得の再利用で動画照合を効率化。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@549f7c491a95a53b1ac312c621bec1ddbe3e22dc/PocketRoll-1.1.22-90.ipa",
+          "size": 4765382,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.21",
           "date": "2026-12-31T18:45:04.814Z",
           "localizedDescription": "連写を1枚の軽量代表画像と全コマの原本グループとして管理。代表コマの違いは候補提示のみ。動画原本照合を再構成し、VP9の4プロファイル、8/10/12bit、対応HDR・色形式、音声再圧縮・モノラル/ステレオ差・AACの余白を検証。安全に一致を確認できない場合は保留。",
