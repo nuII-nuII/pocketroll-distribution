@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.11",
+          "date": "2026-12-31T05:35:31.456Z",
+          "localizedDescription": "カード内の全原本一致を先に紐づけ、同じ原本IDを持つ別カードの統合は後続照合で検証。通常の原本探索を前後5分以内に統一し、24時間探索を廃止。今回の原本共有ログをメールで送信する機能を追加。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@4711ffb5cdd5114c9dd6eb2d90d7b4b30cda4b7e/PocketRoll-1.1.11-79.ipa",
+          "size": 3727019,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.10",
           "date": "2026-12-31T05:03:25.952Z",
           "localizedDescription": "HEICとJPEGの局所差が原因の基準未達に、同寸・同色空間の固定JPEG再圧縮と高解像度の全区画一致による追加検証を導入。元の一致基準と削除保護は変更なし。原本の撮影時刻差診断でGoogle一覧を開けない不具合を修正。",
