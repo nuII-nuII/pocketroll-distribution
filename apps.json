@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.9",
+          "date": "2026-12-31T03:16:11.593Z",
+          "localizedDescription": "並び照合に使う前後写真を対象の前後5分以内に制限。撮影時刻差の診断を追加。複数の確定済みiPhone原本から共有する原本を選択でき、Google原本照合では複数のiPhone原本を比較します。削除保護と対象探索の24時間範囲は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@f160867c1aa34c56d54ed1055b421a2deb829748/PocketRoll-1.1.9-77.ipa",
+          "size": 3675477,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.8",
           "date": "2026-12-31T02:06:17.104Z",
           "localizedDescription": "自動原本照合で近い撮影日時の探索を先に進め、±24時間等の広域探索を後回しにします。16ビットPNGは原寸で透過を確認し共通比較へ。既存の照合基準と原本削除の保護は変更なし。",
