@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.15",
+          "date": "2026-12-31T07:44:07.224Z",
+          "localizedDescription": "動画は写真と共通の候補探索から、実ファイル・全フレーム・音声を照合。再圧縮・寸法差・回転に対応し、未確認・複数一致は保留。PNGの原寸透過を行単位で確認、JPEGの4:2:0→4:4:4再圧縮検証、無地の末端1pxのみの奇数→偶数補正を追加。照合基準・削除の安全条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@2bb679034b89b1adcbae558bd15d21d97a344f09/PocketRoll-1.1.15-83.ipa",
+          "size": 3800674,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.14",
           "date": "2026-12-31T07:02:50.458Z",
           "localizedDescription": "縦横比が逆の画像を90度・270度回転して共通の画素比較で検証。回転しても縦横比の合わないGIFなどは、確認済み寸法から不一致と判定。再圧縮・量子化表・原寸残差の詳細ログを追加。メールの保存済み宛先からmailto:を除去。最終一致基準は変更なし。",
