@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.26",
+          "date": "2027-01-01T17:22:49.226Z",
+          "localizedDescription": "大容量原本のダウンロードは実際に受信が進んでいる間は続行し、停滞・重複・キャンセル・容量制限を確認。動画の長尺全PCM比較とAAC境界処理、CFR変換の時刻に基づく全フレーム対応を改善。HDR/SDRの構造・音声照合結果と色変換未確定を用途非依存の共通比較証拠として表示。Live Photos・バースト・編集情報の残る動画の削除適格性を単独・一括で統一し、誤って削除しないよう保護。既存の手動共有紐付けと自動一致条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@ae6a457958e576d49dbc7f2916e2d7bf70268fe6/PocketRoll-1.1.26-94.ipa",
+          "size": 4937078,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.25",
           "date": "2027-01-01T10:28:55.402Z",
           "localizedDescription": "動画比較の固定処理時間を廃止し、実フレーム・音声処理の進捗を表示。30秒進捗停止時は保留し、取得・容量・メモリ上限とキャンセルを維持。1080p以上のVP9復号を最大2ワーカーで高速化。原本取得前の明確な縦横比・校正済み動画時間の不一致を除外し、矛盾時は実原本を再確認。全フレーム・全PCM一致基準と削除条件は維持。",
