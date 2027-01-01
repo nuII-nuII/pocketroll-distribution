@@ -14,7 +14,7 @@
         {
           "version": "1.1.27",
           "date": "2027-01-01T19:57:25.328Z",
-          "localizedDescription": "診断ツールにGoogle Apps Script経由の診断ログ直接送信を追加。URLと共有秘密を端末内に保存して接続テストでき、自動送信は初期OFF。明示的に有効にすると手動原本取得・照合の失敗時に匿名化したテキストだけを転送。写真・動画・比較ZIPや背景の自動照合は送信対象外。従来のメール共有、照合・紐付け・削除保護は維持。",
+          "localizedDescription": "診断ツールにGoogle Apps Script経由の診断ログ直接送信を追加。URLと共有秘密を端末内に保存して接続テストでき、自動送信は初期OFF。明示的に有効にすると手動原本取得・照合の失敗時に機密情報・任意のファイル名を伏せた診断テキストだけを転送（撮影日時・カメラ名・Google個別URLは含む）。写真・動画・比較ZIPや背景の自動照合は送信対象外。従来のメール共有、照合・紐付け・削除保護は維持。",
           "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@50a6ba8bee183aabf2120a25b6bebd55a3f9fd5a/PocketRoll-1.1.27-95.ipa",
           "size": 5042032,
           "minOSVersion": "18.0"
