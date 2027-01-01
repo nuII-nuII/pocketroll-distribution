@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.25",
+          "date": "2027-01-01T10:28:55.402Z",
+          "localizedDescription": "動画比較の固定処理時間を廃止し、実フレーム・音声処理の進捗を表示。30秒進捗停止時は保留し、取得・容量・メモリ上限とキャンセルを維持。1080p以上のVP9復号を最大2ワーカーで高速化。原本取得前の明確な縦横比・校正済み動画時間の不一致を除外し、矛盾時は実原本を再確認。全フレーム・全PCM一致基準と削除条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@15e59aabcb126ca8beafe7192c04e7fe1b7dcda4/PocketRoll-1.1.25-93.ipa",
+          "size": 4848463,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.24",
           "date": "2027-01-01T09:33:01.138Z",
           "localizedDescription": "動画の原本照合で30ms以内の音声のずれを整列し、重なる範囲の全PCMを比較するよう修正。映像・音声の一致基準、AAC余白を含む既存の全範囲確認、削除条件は維持。",
