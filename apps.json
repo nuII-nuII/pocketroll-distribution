@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.28",
+          "date": "2027-01-01T20:14:03.690Z",
+          "localizedDescription": "診断ログ直接送信の認証確認を改善。保存済み鍵のSHA-256先頭12桁とデプロイIDの一部を確認できるようにしました（共有秘密そのものは表示しません）。入力中の64桁hex形式を確認し、新規保存時に前後空白を除去・A–Fを小文字に整形します。既存の保存値を勝手に変更せず、診断ログ送信、原本照合・共有・削除保護は維持しています。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@dc68163a5dd3452d10f6180cfd8765599b3345e1/PocketRoll-1.1.28-96.ipa",
+          "size": 5047774,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.27",
           "date": "2027-01-01T19:57:25.328Z",
           "localizedDescription": "診断ツールにGoogle Apps Script経由の診断ログ直接送信を追加。URLと共有秘密を端末内に保存して接続テストでき、自動送信は初期OFF。明示的に有効にすると手動原本取得・照合の失敗時に機密情報・任意のファイル名を伏せた診断テキストだけを転送（撮影日時・カメラ名・Google個別URLは含む）。写真・動画・比較ZIPや背景の自動照合は送信対象外。従来のメール共有、照合・紐付け・削除保護は維持。",
