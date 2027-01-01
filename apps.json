@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.23",
+          "date": "2027-01-01T06:56:22.936Z",
+          "localizedDescription": "Googleフォトのバースト代表ラベル・自動非表示サムネイル認識を修正し、専用の詳細WebViewをデスクトップ描画に変更。動画のSDR色空間比較をOS依存レンダリングから共通の明示的色変換に変更。従来の照合・削除条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@31de12e7b56cde778c3a1c19649bf1d43d68e88a/PocketRoll-1.1.23-91.ipa",
+          "size": 4774392,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.22",
           "date": "2026-12-31T19:22:43.143Z",
           "localizedDescription": "連写候補の遅延読み込みと種別判定を修正。動画は編集後の現行版を取得し、回転処理を共通化。微差のある原本候補を目視確認して手動紐付けできるようにし、自動一致・削除とは分離。VP9高速復号とメモリ削減、完全一致する圧縮データの復号省略・取得の再利用で動画照合を効率化。",
