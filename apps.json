@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.29",
+          "date": "2027-01-01T20:34:52.932Z",
+          "localizedDescription": "動画の原本照合で、可変フレームレートから一定フレームレートへの変換時に短い間隔の揺れがあると別コマを比較してしまう問題を修正しました。実際の時刻から決定的に対応を求め、全対象コマ・音声を比較する既存の安全条件を維持します。Mac動画回帰・実機向けビルド確認済み。Simulator・実機UIは未確認です。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@1d5a0b815ae73800d3b895589d62c6d9deb948a5/PocketRoll-1.1.29-97.ipa",
+          "size": 5047512,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.28",
           "date": "2027-01-01T20:14:03.690Z",
           "localizedDescription": "診断ログ直接送信の認証確認を改善。保存済み鍵のSHA-256先頭12桁とデプロイIDの一部を確認できるようにしました（共有秘密そのものは表示しません）。入力中の64桁hex形式を確認し、新規保存時に前後空白を除去・A–Fを小文字に整形します。既存の保存値を勝手に変更せず、診断ログ送信、原本照合・共有・削除保護は維持しています。",
