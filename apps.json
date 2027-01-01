@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.24",
+          "date": "2027-01-01T09:33:01.138Z",
+          "localizedDescription": "動画の原本照合で30ms以内の音声のずれを整列し、重なる範囲の全PCMを比較するよう修正。映像・音声の一致基準、AAC余白を含む既存の全範囲確認、削除条件は維持。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@980a882e1e550caa5be8d7b2e7cf06adfb1826f2/PocketRoll-1.1.24-92.ipa",
+          "size": 4773617,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.23",
           "date": "2027-01-01T06:56:22.936Z",
           "localizedDescription": "Googleフォトのバースト代表ラベル・自動非表示サムネイル認識を修正し、専用の詳細WebViewをデスクトップ描画に変更。動画のSDR色空間比較をOS依存レンダリングから共通の明示的色変換に変更。従来の照合・削除条件は維持。",
