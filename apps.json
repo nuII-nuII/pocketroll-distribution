@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.31",
+          "date": "2027-01-02T11:02:25.581Z",
+          "localizedDescription": "動画原本照合を改善しました。固定HLG→SDR色変換の色再現精度を高め、Metalによる原寸色変換の高速化とCPU厳密照合・安全なフォールバックを追加。VP9復号時の実量子化情報から再圧縮による輝度差を証明できる場合の比較、決定論的CFR間のフレーム変換にも対応しました。全映像・全音声の確認と誤一致防止は維持。実動画11組の正逆照合・負例、Mac正式回帰、iOS18実機向けビルド確認済み。Simulator・実機UIは未確認です。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@2924445ca425d85a700c59378d2a472544b1443c/PocketRoll-1.1.31-99.ipa",
+          "size": 5104263,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.30",
           "date": "2027-01-02T09:24:42.260Z",
           "localizedDescription": "動画原本照合の再標本化を改善し、決定論的なフレーム変換と全出力映像・音声が確認できる場合を通常の一致として扱います。AAC固定遅延、明示再生範囲、無音境界、合法な浮動小数オーバーシュートに対応。HLG→SDRの固定色変換を証明できる場合の照合と、Google検索範囲内に候補がない場合の表示も改善。証明できない映像・音声は引き続き保留し、削除保護は維持します。Mac回帰試験・実機向けビルド確認済み。Simulator・実機UIは未確認です。",
