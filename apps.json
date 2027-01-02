@@ -12,6 +12,14 @@
       "iconURL": "https://raw.githubusercontent.com/nuII-nuII/pocketroll-distribution/main/icon.png",
       "versions": [
         {
+          "version": "1.1.30",
+          "date": "2027-01-02T09:24:42.260Z",
+          "localizedDescription": "動画原本照合の再標本化を改善し、決定論的なフレーム変換と全出力映像・音声が確認できる場合を通常の一致として扱います。AAC固定遅延、明示再生範囲、無音境界、合法な浮動小数オーバーシュートに対応。HLG→SDRの固定色変換を証明できる場合の照合と、Google検索範囲内に候補がない場合の表示も改善。証明できない映像・音声は引き続き保留し、削除保護は維持します。Mac回帰試験・実機向けビルド確認済み。Simulator・実機UIは未確認です。",
+          "downloadURL": "https://cdn.jsdelivr.net/gh/nuII-nuII/pocketroll-distribution@6bf121ce712d49db9d210bf7d71497f9718db190/PocketRoll-1.1.30-98.ipa",
+          "size": 5067929,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.1.29",
           "date": "2027-01-01T20:34:52.932Z",
           "localizedDescription": "動画の原本照合で、可変フレームレートから一定フレームレートへの変換時に短い間隔の揺れがあると別コマを比較してしまう問題を修正しました。実際の時刻から決定的に対応を求め、全対象コマ・音声を比較する既存の安全条件を維持します。Mac動画回帰・実機向けビルド確認済み。Simulator・実機UIは未確認です。",
